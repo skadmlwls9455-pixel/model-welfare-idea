@@ -2,6 +2,10 @@
 
 _English translation of README_KO.md. If the two differ, the Korean original is authoritative._
 
+> **상태: 설계 단계** · 아이디어와 실험 설계만 있고, 아직 실행한 실험이나 결과는 없다.
+>
+> **Status: design stage** · Ideas and experiment design only. No experiments have been run yet, so there are no results.
+
 **Author:** Katherine Nahm (남의진) · **First written:** 2026-10-15 · **Revised:** 2026-11-03
 
 > © 2026 Katherine Nahm. All rights reserved. Copyright in the ideas and writing of this document belongs to the author. When quoting or referencing it, please credit the source (the author's name and a link to this repository). For details, see [LICENSE](LICENSE).

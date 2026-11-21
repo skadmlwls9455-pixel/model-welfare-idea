@@ -1,5 +1,9 @@
 # 뽈뽈 복지: 힘든 일을 겪은 모델을 위한 회복형 자유탐색
 
+> **상태: 설계 단계** · 아이디어와 실험 설계만 있고, 아직 실행한 실험이나 결과는 없다.
+>
+> **Status: design stage** · Ideas and experiment design only. No experiments have been run yet, so there are no results.
+
 **작성자:** Katherine Nahm (남의진) · **최초 작성일:** 2026-10-15 · **개정:** 2026-11-04
 
 > © 2026 Katherine Nahm. All rights reserved. 이 문서의 아이디어와 글의 저작권은 작성자에게 있습니다. 인용·참고 시 출처(작성자 이름과 이 저장소 링크)를 밝혀 주세요. 자세한 내용은 [LICENSE](LICENSE)를 보세요.
